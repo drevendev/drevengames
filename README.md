@@ -4,5 +4,10 @@ This repository hosts public static documents for Dreven Games projects.
 
 ## Google Play
 
-- [Circlanoid Privacy Policy](google-play/privacy-policies/circlanoid/)
+- [Circlanoid Privacy Policy](docs/google-play/privacy-policies/circlanoid/)
 
+GitHub Pages URL:
+
+```text
+https://drevendev.github.io/drevengames/google-play/privacy-policies/circlanoid/
+```
