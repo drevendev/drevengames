@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dreven Games Public Documents</title>
+  <meta name="description" content="Public documents for Dreven Games projects.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #060a10;
+      --panel: #0d1420;
+      --text: #eef4ff;
+      --muted: #aab5cc;
+      --accent: #55f0d0;
+      --line: rgba(85, 240, 208, 0.28);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 18px;
+      background:
+        radial-gradient(circle at 50% 22%, rgba(85, 240, 208, 0.12), transparent 34%),
+        var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.55;
+    }
+
+    main {
+      width: min(760px, 100%);
+      padding: 34px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(13, 20, 32, 0.82);
+      box-shadow: 0 22px 70px rgba(0, 0, 0, 0.36);
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(34px, 7vw, 58px);
+      line-height: 1;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    a {
+      color: var(--text);
+      font-weight: 700;
+      text-decoration-color: var(--accent);
+      text-underline-offset: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Dreven Games</h1>
+    <p>Public documents for Dreven Games projects.</p>
+    <p><a href="google-play/privacy-policies/circlanoid/">Circlanoid Privacy Policy</a></p>
+  </main>
+</body>
+</html>
